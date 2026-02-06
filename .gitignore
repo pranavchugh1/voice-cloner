@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Audio outputs
+output_*.wav
+*.mp3
+
+# IDE
+.vscode/
+.idea/
+
+# Modal
+.modal/
